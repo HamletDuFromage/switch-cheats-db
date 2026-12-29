@@ -20,4 +20,4 @@ All credits go to the authors of the cheat codes.
 
 ## Cheats count
 
-59254 cheats in 2501 titles/5618 updates
+59259 cheats in 2501 titles/5619 updates
